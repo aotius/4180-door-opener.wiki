@@ -11,3 +11,4 @@ Brian Sang
 ## Contents
 
 * [Video Demonstration](https://github.com/aotius/4180-door-opener/wiki/Video-Demonstration)
+* [Presentation](https://github.com/aotius/4180-door-opener/wiki/Presentation)
