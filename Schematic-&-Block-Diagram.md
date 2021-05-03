@@ -54,11 +54,13 @@
 |5V+||||red|
 ||gnd|||black|
 ||p23|||yellow|
-				
-				
-5V Jack	mbed	WiFi Module		
-	gnd	gnd		
-5V+		V+		
-	p26	RST		
-	p28	RX		
-	p27	TX		
+
+### WiFi Module
+
+|5V Jack|mbed|WiFi Module|
+|-------|----|-----------|
+||gnd|gnd|	
+|5V+||V+|		
+||p26|RST|		
+||p28|RX|		
+||p27|TX|		
