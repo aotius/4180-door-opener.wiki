@@ -6,6 +6,10 @@
 
 ![](https://i.imgur.com/MgFEKUB.png)
 
+## Wiring Details
+
+### Bluetooth Module
+
 |5V Jack|mbed|Bluetooth Module|
 |-------|----|----------------|
 ||gnd|gnd|
@@ -14,30 +18,29 @@
 ||p14|TXO|
 ||p13|RXI|
 ||gnd|CTS|		
-				
-				
-mbed	Audio Amp	Speaker		
-p25	in+			
-	S (low for shutdown)			
-	out+	+		
-	out-	-		
-gnd	in-			
-Vout (3.3V)	PWR+			
-gnd	PWR-			
-				
-				
-mbed	Pushbutton			
-p8	1			
-gnd	2			
-				
-				
-				
-				
-				
-				
-				
-				
-5V Jack	mbed	Motor Driver	DC Motor	Servo Motor
+
+### Audio Amp & Speaker
+
+|mbed|Audio Amp|Speaker|		
+|----|---------|-------|
+|p25|in+||
+||S(low for shutdown)||
+||out+|+|
+||out-|-|
+|gnd|in-||
+|Vout (3.3V)|PWR+||
+|gnd|PWR-||			
+
+### Push Button
+		
+|mbed|Pushbutton|
+|----|----------|
+|p8|Top right lead|	
+|gnd|Bottom right lead|		
+
+### Motor Driver
+
+|5V Jack|mbed|Motor Driver|DC Motor|Servo Motor|
 	gnd	gnd		
 		A02	+	
 		A01	-	
