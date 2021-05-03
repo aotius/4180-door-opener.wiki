@@ -41,18 +41,19 @@
 ### Motor Driver
 
 |5V Jack|mbed|Motor Driver|DC Motor|Servo Motor|
-	gnd	gnd		
-		A02	+	
-		A01	-	
-	Vout (3.3V)	Vcc		
-5V+		VM		
-	Vout (3.3V)	STBY		
-	p12	A11		
-	p11	A12		
-	p22	PWMA		
-5V+				red
-	gnd			black
-	p23			yellow
+|-------|----|------------|--------|-----------|
+||gnd|gnd|||	
+|||A02|+||	
+|||A01|-||
+||Vout (3.3V)|Vcc|||
+|5V+||VM||
+||Vout (3.3V)|STBY||
+||p12|A11||		
+||p11|A12||		
+||p22|PWMA||
+|5V+||||red|
+||gnd|||black|
+||p23|||yellow|
 				
 				
 5V Jack	mbed	WiFi Module		
