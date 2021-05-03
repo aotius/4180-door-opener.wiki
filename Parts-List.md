@@ -9,3 +9,5 @@
 |Speaker - PCB Mount|https://www.sparkfun.com/products/11089|
 |Adafruit ESP8266 Huzzah|https://www.adafruit.com/product/2471|
 |SparkFun Mono Audio Amp Breakout - TPA2005D1|https://www.sparkfun.com/products/11044|
+|Servo Motor Mount|N/A - Designed and 3D Printed from scratch|
+|DC Motor Mount|N/A - Designed and 3D Printed from scratch|
