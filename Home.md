@@ -1,4 +1,4 @@
-# MBED Automatic Door Opener
+# MBED Automatic Door Security System
 
 Andrew Jeong
 
