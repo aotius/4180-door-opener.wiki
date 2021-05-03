@@ -1,7 +1,7 @@
 |Part Name|Website Link|
 |---------|------------|
 |Mini Pushbutton Switch|https://www.sparkfun.com/products/97|
-|mbed LPC1768|https://www.sparkfun.com/products/9564|
+|Mbed LPC1768|https://www.sparkfun.com/products/9564|
 |Adafruit Bluefruit LE UART Friend - Bluetooth Low Energy|https://www.adafruit.com/product/2479|
 |Servo - Hitec HS-422|https://www.sparkfun.com/products/11884|
 |Hobby Gearmotor|https://www.sparkfun.com/products/13302|
