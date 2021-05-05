@@ -15,3 +15,4 @@ Brian Sang
 * [Presentation](https://github.com/aotius/4180-door-opener/wiki/Presentation)
 * [Parts List](https://github.com/aotius/4180-door-opener/wiki/Parts-List)
 * [Schematic & Block Diagram](https://github.com/aotius/4180-door-opener/wiki/Schematic-&-Block-Diagram)
+* [DynamoDB Proof](https://github.com/aotius/4180-door-opener/wiki/DynamoDB-Proof)
