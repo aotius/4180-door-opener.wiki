@@ -1,4 +1,4 @@
-![](https://img.youtube.com/vi/r_kTAFbtW50/0.jpg)
+![](https://img.youtube.com/vi/r_kTAFbtW50/1.jpg)
 
 Slide 1 - Introduction
 
